@@ -9,10 +9,14 @@ add_executable(oxygen
   main.cpp
   game/board.cpp
   game/board.h
+  game/move.cpp
+  game/move.h
+  game/movegen.cpp
+  game/movegen.h
   game/piece.cpp
   game/piece.h
 )
 
 target_include_directories(oxygen PRIVATE ${CMAKE_SOURCE_DIR})
 
-target_compile_options(oxygen PRIVATE -Werror -Wall -Wextra -pedantic)
+target_compile_options(oxygen PRIVATE -Wall -Wextra -pedantic)

@@ -16,6 +16,8 @@ public:
 
   ~Piece() = default;
 
+  bool operator==(const Piece &piece) const;
+
   PieceType type;
   Color color;
 };
